@@ -21,7 +21,7 @@ class Student {
 }
 
 // Creating an object
-let student1 = new Student(101, "Supriya", "AI & DS");
+let student2 = new Student(101, "Supriya", "AI & DS");
 
 // Calling the method
-student1.display();
+student2.display();
